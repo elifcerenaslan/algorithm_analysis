@@ -1,0 +1,11 @@
+{
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "python_version": "3.14.6",
+    "physical_cores": 8,
+    "logical_cores": 16,
+    "total_ram_gb": 15.26,
+    "gpu": "No GPU used / CPU-only execution",
+    "scikit_learn_version": "1.10.0",
+    "codecarbon_available": true
+}
