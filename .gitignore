@@ -4,3 +4,5 @@ __pycache__/
 data/ 
 *.csv 
 !results/summary_results.csv
+!results/raw_results.csv
+!results/raw_results.csv
